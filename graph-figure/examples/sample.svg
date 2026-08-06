@@ -1,0 +1,28 @@
+<svg viewBox="-315 -420 630 710" xmlns="http://www.w3.org/2000/svg" role="img">
+<style>.gf-node-0{fill:#294066;fill-opacity:.14;stroke:#294066;stroke-width:1.6}.gf-node-1{fill:#276749;fill-opacity:.14;stroke:#276749;stroke-width:1.6}.gf-node-2{fill:#8a5a12;fill-opacity:.14;stroke:#8a5a12;stroke-width:1.6}.gf-node-3{fill:#574a86;fill-opacity:.14;stroke:#574a86;stroke-width:1.6}.gf-node-4{fill:#9b342a;fill-opacity:.14;stroke:#9b342a;stroke-width:1.6}.gf-node-5{fill:#5c6672;fill-opacity:.14;stroke:#5c6672;stroke-width:1.6}.gf-edge{stroke:#e4e2db;stroke-width:1.4;fill:none}.gf-elab{font:11px sans-serif;fill:#1b2733;fill-opacity:.75}.gf-label{font:13px sans-serif;fill:#1b2733}.gf-bg{fill:#ffffff}</style>
+<rect class="gf-bg" x="-315" y="-420" width="630" height="710"/>
+<line class="gf-edge" x1="225.0" y1="199.9" x2="0.0" y2="-329.8"/>
+<text class="gf-elab" x="112.5" y="-69.0" text-anchor="middle">REST</text>
+<line class="gf-edge" x1="225.0" y1="59.9" x2="0.0" y2="-329.8"/>
+<line class="gf-edge" x1="0.0" y1="-329.8" x2="60.6" y2="-224.8"/>
+<text class="gf-elab" x="30.3" y="-281.3" text-anchor="middle">verify</text>
+<line class="gf-edge" x1="60.6" y1="-224.8" x2="-60.6" y2="-224.8"/>
+<line class="gf-edge" x1="0.0" y1="-329.8" x2="-60.6" y2="-224.8"/>
+<line class="gf-edge" x1="60.6" y1="-224.8" x2="-225.0" y2="199.9"/>
+<text class="gf-elab" x="-82.2" y="-16.5" text-anchor="middle">append</text>
+<line class="gf-edge" x1="-225.0" y1="199.9" x2="-225.0" y2="59.9"/>
+<circle class="gf-node-0" cx="60.6" cy="-224.8" r="28"/>
+<circle class="gf-node-0" cx="-60.6" cy="-224.8" r="22"/>
+<circle class="gf-node-0" cx="0.0" cy="-329.8" r="22"/>
+<circle class="gf-node-1" cx="225.0" cy="199.9" r="16"/>
+<circle class="gf-node-1" cx="225.0" cy="59.9" r="16"/>
+<circle class="gf-node-2" cx="-225.0" cy="199.9" r="16"/>
+<circle class="gf-node-2" cx="-225.0" cy="59.9" r="16"/>
+<text class="gf-label" x="15.1" y="-178.8">認証モジュール</text>
+<text class="gf-label" x="-90.8" y="-184.8">Database</text>
+<text class="gf-label" x="-41.5" y="-289.8">API Gateway</text>
+<text class="gf-label" x="191.5" y="233.9">管理画面UI</text>
+<text class="gf-label" x="187.3" y="93.9">Mobile App</text>
+<text class="gf-label" x="-251.0" y="233.9">監査ログ</text>
+<text class="gf-label" x="-255.2" y="93.9">Alerting</text>
+</svg>

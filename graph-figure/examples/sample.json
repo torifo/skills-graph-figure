@@ -1,0 +1,20 @@
+{
+  "nodes": [
+    {"id":"auth","label":"認証モジュール","group":"core","size":3},
+    {"id":"db","label":"Database","group":"core","size":2},
+    {"id":"api","label":"API Gateway","group":"core","size":2},
+    {"id":"ui","label":"管理画面UI","group":"front"},
+    {"id":"mobile","label":"Mobile App","group":"front"},
+    {"id":"log","label":"監査ログ","group":"ops"},
+    {"id":"alert","label":"Alerting","group":"ops"}
+  ],
+  "edges": [
+    {"from":"ui","to":"api","label":"REST"},
+    {"from":"mobile","to":"api"},
+    {"from":"api","to":"auth","label":"verify"},
+    {"from":"auth","to":"db"},
+    {"from":"api","to":"db"},
+    {"from":"auth","to":"log","label":"append"},
+    {"from":"log","to":"alert"}
+  ]
+}
