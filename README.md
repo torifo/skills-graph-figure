@@ -73,3 +73,9 @@ Claude Code に「X の依存マップを図にして」と頼めば、スキル
 #### 関連
 
 - [`skills-visual-report`](https://github.com/torifo/skills-visual-report) — 図トリアージから本スキルを呼ぶレポートハウススタイル
+
+---
+
+## License / ライセンス
+
+[MIT](LICENSE) © 2026 torifo
